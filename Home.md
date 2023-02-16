@@ -7,6 +7,7 @@ Welcome to the BlokTech wiki!
 Het concept wat ik wil maken is een Sportbuddy matching app. Deze match app word gebaseerd op Niveau, leeftijd, ervaring en de spiergroep. Hierdoor kan je snel aan een maatje komen om samen te kunnen sporten.
 
 **Look for inspiration, what components do you see in the wild and will fit your matching application?**
+![inspiratiefilter](https://user-images.githubusercontent.com/112852776/219493325-77f3a90b-8756-40d3-aeb0-40a9543b79fc.png)
 
 
 **What will be done server-side, what will be done client-side?**
