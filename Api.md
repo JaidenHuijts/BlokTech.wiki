@@ -22,10 +22,10 @@ Om gymbuddy's zo goed mogelijk te matchen wil ik data van gebruikers opvragen om
 
 ## Traitify
 
-## Wat is Traitify voor API?
+###  Wat is Traitify voor API?
 Traitify is een personality API die persoonlijkheden van gebruikers weergeeft en vergelijkt. 
 
-## Waar ga ik het voor gebruiken?
+### Waar ga ik het voor gebruiken?
 Ik wil het gebruiken zodat gebruikers niet alleen op sport activiteiten en prestaties hoeven te filteren maar ook op de persoonlijkheid van een sporter. Het gaat er niet alleen om dat de gebruiker een sportmaatje vind die op hetzelfde niveau is als jij maar ook dat iemand een leuke tijd heeft met diegene en een goede vibe heeft.
 
 ![]( https://mms.businesswire.com/media/20200514005025/en/791377/2/traitify_logo_blue_%281%29.jpg)
