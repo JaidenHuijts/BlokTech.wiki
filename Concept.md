@@ -3,6 +3,8 @@ Het concept wat ik wil maken is een Sportbuddy matching app. Deze match app word
 # Brainstorm
 ![inspiratiefilter](https://user-images.githubusercontent.com/112852776/219493325-77f3a90b-8756-40d3-aeb0-40a9543b79fc.png)
 
+# Concurrentie onderzoek
+
 # Doelgroep onderzoek
 
 ## Voor welke doelgroep maak ik mijn feature?
