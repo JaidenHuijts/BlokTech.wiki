@@ -7,6 +7,21 @@ Met behulp van een API kunnen ontwikkelaars eenvoudig functies en diensten van e
 
 Een API is als een ober in een restaurant. Het geeft de klanten (softwaretoepassingen) toegang tot de keuken (functionaliteit) en brengt hen wat ze hebben besteld zonder dat ze de keuken in hoeven te gaan en precies weten hoe het eten wordt gemaakt. Het stelt ontwikkelaars in staat om makkelijker software te bouwen door gebruik te maken van functionaliteit van andere systemen.
 
+# Third party API
+
+# Progressive Enhancement
+**Look for inspiration, what components do you see in the wild and will fit your matching application?**
+
+
+**What will be done server-side, what will be done client-side?**
+De match app moet bestaan uit twee delen, de klant/gebruiker moet zijn of haar voorkeuren doorgeven in de filter machine. Dit gebeurd dan ook client side. De server verwerkt de ingevoerde data en zoekt hierop bij passende mensen die dezelfde voorkeuren hebben. Als dit zo is geeft de server dit door aan de klant, dit laatste word server-side uitgevoerd.
+
+**Are you going to use web API's on the client to enhance the user experience?**
+Ja ik ga json hiervoor gebruiken
+
+**What will happen if JavaScript is disabled? Will it degrade gracefully to HTML & CSS?**
+Als de javascript uitgeschakeld word is er kans dat alleen de filter zelf het niet meer doet en de resultaten niet laat zien. 
+
 ## Tredict API
 
 ### Wat is Tredict voor API?
@@ -29,8 +44,5 @@ Traitify is een personality API die persoonlijkheden van gebruikers weergeeft en
 Ik wil het gebruiken zodat gebruikers niet alleen op sport activiteiten en prestaties hoeven te filteren maar ook op de persoonlijkheid van een sporter. Het gaat er niet alleen om dat de gebruiker een sportmaatje vind die op hetzelfde niveau is als jij maar ook dat iemand een leuke tijd heeft met diegene en een goede vibe heeft.
 
 ![]( https://mms.businesswire.com/media/20200514005025/en/791377/2/traitify_logo_blue_%281%29.jpg)
-
-# Progressive Enhancement
-
 
 
