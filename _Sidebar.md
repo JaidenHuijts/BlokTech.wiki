@@ -1,6 +1,6 @@
 # Concept
 * Ideas and Concept
-* [Target Audience](https://github.com/JaidenHuijts/BlokTech/wiki/Audience) 
+* [Doelgroep onderzoek](https://github.com/JaidenHuijts/BlokTech/wiki/Audience) 
 * Job Stories
 * Requirements
 * Design and Styling
