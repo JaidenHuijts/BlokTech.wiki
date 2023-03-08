@@ -1,5 +1,7 @@
 Het concept wat ik wil maken is een Sportbuddy matching app. Deze match app word gebaseerd op Niveau, leeftijd, ervaring en de spiergroep. Hierdoor kan je snel aan een maatje komen om samen te kunnen sporten.
 
+# Brainstorm
+
 # Doelgroep onderzoek
 
 ## Voor welke doelgroep maak ik mijn feature?
@@ -28,3 +30,7 @@ In deze enquete heb ik 8 vragen gesteld om de doelgroep beter te leren kennen en
 <img width="707" alt="Schermafbeelding 2023-03-08 om 10 29 33" src="https://user-images.githubusercontent.com/112852776/223731374-537c98e2-4f79-4221-a742-d34a9263c793.png">
 <img width="726" alt="Schermafbeelding 2023-03-08 om 16 07 57" src="https://user-images.githubusercontent.com/112852776/223751683-7f93eb2e-04b0-4eae-9479-3b8abc4be845.png">
 <img width="724" alt="Schermafbeelding 2023-03-08 om 16 08 06" src="https://user-images.githubusercontent.com/112852776/223751707-700e1750-b598-4779-affb-59fe1e1ee3e7.png">
+
+# Requirements List (MOSCOW)
+
+# Design en style
