@@ -9,7 +9,7 @@ In deze enquete heb ik 8 vragen gesteld om de doelgroep beter te leren kennen en
 <img width="759" alt="Schermafbeelding 2023-03-07 om 23 12 40" src="https://user-images.githubusercontent.com/112852776/223730717-a4a42a46-75af-4b2a-a5bd-6cf0b498f87c.png">
 <img width="763" alt="Schermafbeelding 2023-03-07 om 23 12 46" src="https://user-images.githubusercontent.com/112852776/223730732-6f1f972a-4c60-40a2-94ee-f21bcf3dfba2.png">
 <img width="765" alt="Schermafbeelding 2023-03-07 om 23 12 52" src="https://user-images.githubusercontent.com/112852776/2237
-<img width="755" alt="Schermafbeelding 2023-03-07 om 23 12 59" src="https://user-images.githubusercontent.com/112852776/223730809-25001913-7205-4549-b871-1a560296c0a2.png">
-30758-233684bf-b2f7-4066-8c88-724529fcb5e9.png">
+
+<img width="755" alt="Schermafbeelding 2023-03-07 om 23 12 59" src="https://user-images.githubusercontent.com/112852776/223731235-a2a29d4e-afe0-4472-8e2d-b78bcb018704.png">
 
 
