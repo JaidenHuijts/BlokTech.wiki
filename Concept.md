@@ -34,3 +34,5 @@ In deze enquete heb ik 8 vragen gesteld om de doelgroep beter te leren kennen en
 # Requirements List (MOSCOW)
 
 # Design en style
+
+# Job Stories
