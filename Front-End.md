@@ -30,6 +30,7 @@ Ik wil het gebruiken zodat gebruikers niet alleen op sport activiteiten en prest
 
 ![]( https://mms.businesswire.com/media/20200514005025/en/791377/2/traitify_logo_blue_%281%29.jpg)
 
+# Progressive Enhancement
 
 
 
